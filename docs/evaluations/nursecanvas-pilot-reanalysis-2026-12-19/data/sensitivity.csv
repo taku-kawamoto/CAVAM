@@ -1,0 +1,11 @@
+scenario,input_saving_seconds,records_per_bed_day,beds,days,combined_coverage_fraction,extra_seconds_per_applicable_record,applicable_records_per_year,net_seconds_per_applicable_record,hours_per_year_before_fixed_overheads,yen_per_minute_assumption,labor_cost_equivalent_yen_before_costs
+historical_full_coverage,66.75,20,15,360,1.0,0,108000.0,66.75,2002.5,58,6968700.0
+trial1_full_coverage,33.5,20,15,360,1.0,0,108000.0,33.5,1005.0,58,3497400.0
+trial2_full_coverage,100.0,20,15,360,1.0,0,108000.0,100.0,3000.0,58,10440000.0
+half_record_volume,66.75,10,15,360,1.0,0,54000.0,66.75,1001.25,58,3484350.0
+coverage_50pct,66.75,20,15,360,0.5,0,54000.0,66.75,1001.25,58,3484350.0
+coverage_25pct,66.75,20,15,360,0.25,0,27000.0,66.75,500.625,58,1742175.0
+overhead_30s_full_coverage,66.75,20,15,360,1.0,30,108000.0,36.75,1102.5,58,3836700.0
+overhead_30s_coverage_50pct,66.75,20,15,360,0.5,30,54000.0,36.75,551.25,58,1918350.0
+break_even_coverage_50pct,66.75,20,15,360,0.5,66.75,54000.0,0.0,0.0,58,0.0
+negative_coverage_50pct,66.75,20,15,360,0.5,90,54000.0,-23.25,-348.75,58,-1213650.0

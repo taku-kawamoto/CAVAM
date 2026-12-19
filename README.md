@@ -62,6 +62,12 @@ Select a demonstration staff profile to explore the clinical or management scree
 
 The videos and architecture illustrate the project's broader design vision and may include features beyond the current code.
 
+## Historical NurseCanvas pilot evaluation
+
+[Read the retrospective evaluation report and next-study protocol](docs/evaluations/nursecanvas-pilot-reanalysis-2026-12-19/README.md) — Japanese report with an English executive summary, pseudonymized measurements, reproducible calculations and source limitations.
+
+In a historical exploratory evaluation with **two external nurses**, mean recorded input time was 232.50 seconds for keyboard input and 165.75 seconds for NurseCanvas (66.75 seconds / 28.7% less recorded time). Task equivalence, record quality and full workflow time were not documented. The tested build could not be identified, so these observations do **not** validate the current code, an AI-specific effect, clinical safety or financial ROI.
+
 ## Scope and limitations
 
 This is an exploratory software prototype, not a production clinical system. It uses mock data, preset staff profiles, simple calculations and illustrative rules. The public code does not implement an external LLM integration, production authentication, persistent clinical records or live electronic health record integration. The demonstration approval flow is not a secure access-control mechanism.
@@ -77,3 +83,4 @@ Developed as a personal portfolio project at the intersection of clinical nursin
 ---
 
 **日本語概要:** CAVAMは、看護記録・確認業務・職員の負荷の可視化・退院支援などの業務改善を検討するための個人開発プロトタイプです。公開版は仮想病棟データを用いたデモであり、実際の医療業務や臨床判断に使用するものではありません。
+

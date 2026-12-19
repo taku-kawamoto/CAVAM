@@ -1,0 +1,7 @@
+participant_id,trial,keyboard_seconds,nursecanvas_seconds,keyboard_source_cell,nursecanvas_source_cell
+P01,1,312,288,S01:シート1!C3,S01:シート1!E3
+P01,2,255,150,S01:シート1!D3,S01:シート1!F3
+P02,1,179,136,S01:シート1!C5,S01:シート1!E5
+P02,2,184,89,S01:シート1!D5,S01:シート1!F5
+DEV,1,191,151,S01:シート1!C2,S01:シート1!E2
+DEV,2,199,144,S01:シート1!D2,S01:シート1!F2

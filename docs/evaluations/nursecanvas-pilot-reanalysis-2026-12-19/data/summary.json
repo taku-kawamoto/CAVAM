@@ -1,0 +1,111 @@
+{
+  "analysis_date_jst": "2026-12-19",
+  "scope": "Retrospective descriptive reconstruction; not a new trial or causal AI evaluation",
+  "saving_sign_convention": "keyboard_seconds - nursecanvas_seconds; positive means less recorded NC time",
+  "primary_external": {
+    "ordinal_comparisons": 4,
+    "keyboard_mean_seconds": 232.5,
+    "nursecanvas_mean_seconds": 165.75,
+    "saving_mean_seconds": 66.75,
+    "reduction_percent_ratio_of_means": 28.70967741935484,
+    "independent_participants": 2,
+    "keyboard_total_seconds": 930.0,
+    "nursecanvas_total_seconds": 663.0,
+    "participant_saving_range_seconds": [
+      64.5,
+      69.0
+    ],
+    "mean_participant_reduction_percent_different_estimand": 30.383925838471292
+  },
+  "external_by_trial": {
+    "1": {
+      "ordinal_comparisons": 2,
+      "keyboard_mean_seconds": 245.5,
+      "nursecanvas_mean_seconds": 212.0,
+      "saving_mean_seconds": 33.5,
+      "reduction_percent_ratio_of_means": 13.64562118126273
+    },
+    "2": {
+      "ordinal_comparisons": 2,
+      "keyboard_mean_seconds": 219.5,
+      "nursecanvas_mean_seconds": 119.5,
+      "saving_mean_seconds": 100.0,
+      "reduction_percent_ratio_of_means": 45.558086560364465
+    }
+  },
+  "per_participant": {
+    "P01": {
+      "ordinal_comparisons": 2,
+      "keyboard_mean_seconds": 283.5,
+      "nursecanvas_mean_seconds": 219.0,
+      "saving_mean_seconds": 64.5,
+      "reduction_percent_ratio_of_means": 22.75132275132275,
+      "group": "external",
+      "keyboard_seconds_trial2_minus_trial1": -57.0,
+      "keyboard_seconds_trial2_change_percent": -18.26923076923077,
+      "nursecanvas_seconds_trial2_minus_trial1": -138.0,
+      "nursecanvas_seconds_trial2_change_percent": -47.916666666666664
+    },
+    "P02": {
+      "ordinal_comparisons": 2,
+      "keyboard_mean_seconds": 181.5,
+      "nursecanvas_mean_seconds": 112.5,
+      "saving_mean_seconds": 69.0,
+      "reduction_percent_ratio_of_means": 38.01652892561984,
+      "group": "external",
+      "keyboard_seconds_trial2_minus_trial1": 5.0,
+      "keyboard_seconds_trial2_change_percent": 2.793296089385475,
+      "nursecanvas_seconds_trial2_minus_trial1": -47.0,
+      "nursecanvas_seconds_trial2_change_percent": -34.55882352941177
+    },
+    "DEV": {
+      "ordinal_comparisons": 2,
+      "keyboard_mean_seconds": 195.0,
+      "nursecanvas_mean_seconds": 147.5,
+      "saving_mean_seconds": 47.5,
+      "reduction_percent_ratio_of_means": 24.358974358974358,
+      "group": "developer_reference",
+      "keyboard_seconds_trial2_minus_trial1": 8.0,
+      "keyboard_seconds_trial2_change_percent": 4.18848167539267,
+      "nursecanvas_seconds_trial2_minus_trial1": -7.0,
+      "nursecanvas_seconds_trial2_change_percent": -4.635761589403973
+    }
+  },
+  "recommendation": {
+    "scale": "1-10; nonstandard NPS field",
+    "values": [
+      6,
+      4
+    ],
+    "n": 2,
+    "mean": 5,
+    "standard_nps": null
+  },
+  "source_candidate_rows_without_timings": 7,
+  "original_formula_annual_yen_by_participant": {
+    "P01": 6733800.0,
+    "P02": 7203600.0,
+    "DEV": 4959000.0
+  },
+  "cost_memo_assumptions": {
+    "annual_yen": 6700000,
+    "annual_hours": 1920,
+    "derived_yen_per_hour": 3489.5833333333335,
+    "derived_yen_per_minute": 58.15972222222222,
+    "worksheet_yen_per_minute": 58
+  },
+  "unmeasured": [
+    "exact_trial_date",
+    "task_equivalence",
+    "input_text_length",
+    "order",
+    "record_quality",
+    "correction_time",
+    "full_workflow_time",
+    "clinical_outcomes",
+    "deployment_cost",
+    "cash_savings",
+    "tested_build",
+    "AI_incremental_effect"
+  ]
+}

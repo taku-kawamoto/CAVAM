@@ -1,0 +1,4 @@
+participant_id,group,recommendation_1_10,rating_source_cell
+P01,external,6,S01:シート1!P3
+P02,external,4,S01:シート1!P5
+DEV,developer_reference,,
